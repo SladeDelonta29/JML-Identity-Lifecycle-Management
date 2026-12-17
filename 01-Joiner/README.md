@@ -61,11 +61,24 @@ Following **Role-Based Access Control (RBAC)** and the **principle of least priv
 | **SG_AllStaff** | Standard access every employee receives |
 | **SG_Nursing** | Access specific to the Nursing department |
 
-Her **Groups** page lists **only these two groups**. Jasmine is **not a member of any other security group** in the organization, and no administrative roles were assigned. Her access matches exactly what the request approved.
+Evercrest Healthy has **six security groups**, one for all staff and one for each department:
+
+| Group | Jasmine a member? |
+|---|---|
+| SG_AllStaff | ✅ Yes |
+| SG_Nursing | ✅ Yes |
+| SG_Finance | ❌ No |
+| SG_HR | ❌ No |
+| SG_IT | ❌ No |
+| SG_Marketing | ❌ No |
+
+![All six security groups in the Evercrest Healthy tenant](images/03a-all-security-groups.png)
+
+Her **Groups** page lists **only SG_AllStaff and SG_Nursing**: 2 of the 6 groups. Jasmine is **not a member of any other department's security group**, and no administrative roles were assigned. Her access matches exactly what the request approved.
 
 ![Jasmine Carter's group memberships: SG_AllStaff and SG_Nursing only](images/03-group-memberships.png)
 
-**This is least privilege in practice.** Other departments, such as Billing or other clinical teams, have their own security groups with access to their own data and systems. A Registered Nurse has no business need for that access, so she doesn't get it. If her account were ever compromised, the attacker would be limited to what a nurse can reach, not everything in the organization. Limiting access this way reduces the **blast radius** of a compromised account and keeps sensitive data, such as patient or billing records, available only to the people who need it.
+**This is least privilege in practice.** Other departments, such as Finance, HR, IT, and Marketing, have their own security groups with access to their own data and systems. A Registered Nurse has no business need for that access, so she doesn't get it. If her account were ever compromised, the attacker would be limited to what a nurse can reach, not everything in the organization. Limiting access this way reduces the **blast radius** of a compromised account and keeps sensitive data, such as patient or billing records, available only to the people who need it.
 
 **Why groups instead of direct assignment:** Access tied to groups is easier to manage, review, and remove. When Jasmine changes roles or leaves, updating her group memberships changes all related access at once, which is what makes the Mover and Leaver phases reliable.
 
