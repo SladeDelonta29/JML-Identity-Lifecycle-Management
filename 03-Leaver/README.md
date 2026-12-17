@@ -116,7 +116,9 @@ The failed attempt was also recorded in the **sign-in logs**, and every administ
 
 ## 5. Closing the Request
 
-I prepared a completion email to HR confirming that the offboarding request was processed: account disabled, sessions revoked, all security group memberships removed, and the account retained as requested.
+I sent a completion email to HR confirming that the offboarding request was processed: account disabled, sessions revoked, all security group memberships removed, restrictions validated through authentication testing and audit log review, and the identity record retained as requested.
+
+![Offboarding completion email to HR](images/08-completion-email.png)
 
 **Note on timing:** HR specified a termination time of **January 29, 2027 at 5:00 PM EST**. For this lab, the changes were processed on December 17, 2026 to demonstrate the workflow. In production, offboarding would be timed to the termination time: early enough that no access remains after the employee leaves, but not before, so she can finish her last day.
 
