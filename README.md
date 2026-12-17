@@ -4,7 +4,17 @@
 
 This project demonstrates how an organization manages a user's access from their first day, through a role change, to their departure, and how every change is verified and recorded for audit.
 
-> 🚧 **Project in progress.** Sections are added as each phase is completed.
+## Lifecycle at a Glance
+
+One employee, **Jasmine Carter**, followed through the full lifecycle:
+
+| Phase | Change | Groups (of 6) | Account |
+|---|---|---|---|
+| **Joiner** | Hired as a Registered Nurse in Nursing | SG_AllStaff, SG_Nursing (**2**) | Enabled, MFA registered |
+| **Mover** | Transferred to Finance | SG_AllStaff, SG_Finance (**2**): Nursing access revoked | Enabled |
+| **Leaver** | Resigned | **0**: all access removed | Disabled, sessions revoked, identity retained |
+
+Every phase started with an approved HR request, was verified, and was recorded in the Microsoft Entra ID **audit logs** and **sign-in logs**.
 
 ## What Is JML?
 
