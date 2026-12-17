@@ -93,6 +93,17 @@ I reviewed the **Microsoft Entra ID audit logs** to confirm the group changes we
 
 ![Audit log showing group membership changes](images/07-audit-log.png)
 
+The **attribute changes** were recorded too. Filtering the audit logs to the **UserManagement** category showed an **Update user** entry for Jasmine at **12/17/26, 5:00:44 AM**. Its **Modified Properties** tab records the exact before-and-after values:
+
+| Property | Old value | New value |
+|---|---|---|
+| Department | Nursing | **Finance** |
+| JobTitle | Registered Nurse | **Financial Support Specialist** |
+
+This proves the changes were **saved** (not just entered in the form), and records **what** changed, **when**, and the original values, which is the evidence an auditor needs to verify a Mover change.
+
+![Audit log Update user entry with Modified Properties: Department and JobTitle](images/07b-audit-log-attribute-change.png)
+
 *(The audit logs are covered in more detail in [Audit and Evidence](../04-Audit-and-Evidence/README.md).)*
 
 ### Verification summary
@@ -106,6 +117,7 @@ I reviewed the **Microsoft Entra ID audit logs** to confirm the group changes we
 | SG_AllStaff (standard employee access) retained | ✅ Verified |
 | No access to other departments' groups | ✅ Verified |
 | Group changes recorded in the audit log | ✅ Verified |
+| Attribute changes recorded in the audit log (old and new values) | ✅ Verified |
 
 **Scope note:** Verification was performed at the **directory and security group level** in Microsoft Entra ID. In this lab environment, the security groups are not connected to real clinical or financial applications, so application-level access was not tested.
 
